@@ -1,7 +1,18 @@
+# Python cache & virtual environments
 __pycache__/
+*.py[cod]
+*$py.class
 .venv/
-bin/
-obj/
-.vs/
+venv/
+.pytest_cache/
+
+# Local model backups & temporary files
+backups/
 *.rnp~
+*.restoring
 *.bak
+
+# IDE settings
+.vscode/
+.idea/
+.vs/

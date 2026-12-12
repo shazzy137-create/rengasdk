@@ -1,0 +1,161 @@
+2026-12-12T17:39:08+0300 | INFO     | [BACKUP] Создана резервная копия v001 (baseline-original): security_audit_model.original.v001.20261212T143908Z.baseline-original.rnp | SHA-256=f6699bf029dc52982649f67c0d0dd0e3ef1dfde2417e89a3a045febcdf10f2c6
+2026-12-12T17:39:08+0300 | INFO     | Открытие модели Renga: E:\modelrenga\security_audit_model.rnp
+2026-12-12T17:39:08+0300 | INFO     | Подключено к Renga COM API (версия 9.4.0.34553)
+2026-12-12T17:39:08+0300 | INFO     | Аудит открытого проекта: E:\modelrenga\security_audit_model.rnp
+2026-12-12T17:39:08+0300 | INFO     | Найдено определений свойства 'Security_Level' в IPropertyManager: 2 ({A288D248-C715-4796-A911-83B2DCD4BDD9}, {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4})
+2026-12-12T17:39:08+0300 | INFO     | Найдено определений свойства 'Encryption_Status' в IPropertyManager: 2 ({B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B}, {B399E359-D826-5807-BA22-94C3EDE5CEEA})
+2026-12-12T17:39:08+0300 | INFO     | Всего объектов в модели IModel: 14
+2026-12-12T17:39:08+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100016 | Name="Стена: 200,00 мм" | Encryption_Status=None
+2026-12-12T17:39:08+0300 | WARNING  | [STAGE 2] УЯЗВИМОСТЬ | ID=100016 | Name="Стена: 200,00 мм" | issue="Missing Encryption" (текущее значение: None)
+2026-12-12T17:39:08+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100017 | Name="Стена: 200,00 мм" | Encryption_Status=None
+2026-12-12T17:39:08+0300 | WARNING  | [STAGE 2] УЯЗВИМОСТЬ | ID=100017 | Name="Стена: 200,00 мм" | issue="Missing Encryption" (текущее значение: None)
+2026-12-12T17:39:08+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100019 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T17:39:08+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100021 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T17:39:08+0300 | INFO     | Итоги аудита: всего объектов=14 | Top_Secret=4 | уязвимых=2
+2026-12-12T17:39:08+0300 | INFO     | Отчёт сохранён (UTF-8 без BOM): E:\modelrenga\report.json
+2026-12-12T17:39:08+0300 | INFO     | Контрольная сумма SHA-256 (E:\modelrenga\report.sha256): 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12T17:39:08+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T17:39:08+0300 | INFO     | [VALIDATOR] Валидация отчёта и модели .rnp УСПЕШНА (Top_Secret=4, активных уязвимостей в модели=2).
+2026-12-12T17:39:08+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T17:39:08+0300 | CRITICAL | [SECURITY ALERT] Отчет был скомпрометирован! (Несовпадение SHA-256: ожидалось 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7, вычислено a7aadd2cb4ae08f9d0538baf210243c1d6fcb6df57b447f93ced65aa3dc67580)
+2026-12-12T17:39:08+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T17:39:09+0300 | INFO     | [BACKUP] Создана резервная копия v002 (pre-remediation): security_audit_model.v002.20261212T143909Z.pre-remediation.rnp | SHA-256=f6699bf029dc52982649f67c0d0dd0e3ef1dfde2417e89a3a045febcdf10f2c6
+2026-12-12T17:39:09+0300 | INFO     | Транзакция IOperation.Start() открыта для обновления 2 объектов.
+2026-12-12T17:39:09+0300 | INFO     | Транзакция IOperation.Apply() успешно зафиксирована.
+2026-12-12T17:39:09+0300 | INFO     | [AUDIT] REMEDIATED | ID=100016 | Name="Стена: 200,00 мм" | Encryption_Status: было="None" -> стало="AES-256"
+2026-12-12T17:39:09+0300 | INFO     | [AUDIT] REMEDIATED | ID=100017 | Name="Стена: 200,00 мм" | Encryption_Status: было="None" -> стало="AES-256"
+2026-12-12T17:39:09+0300 | INFO     | Изменения сохранены на диск в файл модели: E:\modelrenga\security_audit_model.rnp
+2026-12-12T17:39:09+0300 | INFO     | Итог безопасного устранения: обновлено=2 | пропущено (идемпотентно)=0 | всего по отчёту=2
+2026-12-12T17:39:09+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T17:39:09+0300 | INFO     | [AUDIT] IDEMPOTENT SKIP | ID=100016 | Name="Стена: 200,00 мм" | Encryption_Status: было="AES-256" -> стало="AES-256" (изменение не требуется)
+2026-12-12T17:39:09+0300 | INFO     | [AUDIT] IDEMPOTENT SKIP | ID=100017 | Name="Стена: 200,00 мм" | Encryption_Status: было="AES-256" -> стало="AES-256" (изменение не требуется)
+2026-12-12T17:39:09+0300 | INFO     | Идемпотентный запуск завершён: все 2 объектов из отчёта уже имеют Encryption_Status="AES-256". Транзакция не требуется.
+2026-12-12T17:39:09+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T17:39:09+0300 | INFO     | [VALIDATOR] Валидация отчёта и модели .rnp УСПЕШНА (Top_Secret=4, активных уязвимостей в модели=0).
+2026-12-12T17:39:09+0300 | INFO     | Подключено к Renga COM API (версия 9.4.0.34553)
+2026-12-12T17:39:09+0300 | INFO     | Аудит открытого проекта: E:\modelrenga\security_audit_model.rnp
+2026-12-12T17:39:09+0300 | INFO     | Найдено определений свойства 'Security_Level' в IPropertyManager: 2 ({A288D248-C715-4796-A911-83B2DCD4BDD9}, {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4})
+2026-12-12T17:39:09+0300 | INFO     | Найдено определений свойства 'Encryption_Status' в IPropertyManager: 2 ({B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B}, {B399E359-D826-5807-BA22-94C3EDE5CEEA})
+2026-12-12T17:39:09+0300 | INFO     | Всего объектов в модели IModel: 14
+2026-12-12T17:39:09+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100016 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T17:39:09+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100017 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T17:39:09+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100019 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T17:39:09+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100021 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T17:39:09+0300 | INFO     | Итоги аудита: всего объектов=14 | Top_Secret=4 | уязвимых=0
+2026-12-12T17:39:09+0300 | INFO     | Отчёт сохранён (UTF-8 без BOM): C:\Users\ilya\AppData\Local\Temp\tmp6r2_7n2z\report_after.json
+2026-12-12T17:39:09+0300 | INFO     | Контрольная сумма SHA-256 (C:\Users\ilya\AppData\Local\Temp\tmp6r2_7n2z\report_after.sha256): 7a1d90ab80d35eb28ad183d0fbda2516cc271431350cd05acab5624112ea3daa
+2026-12-12T17:39:09+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T17:39:10+0300 | WARNING  | [VALIDATOR] Обнаружено несоответствие: Рассинхронизация отчёта с моделью: свойства Encryption_Status уже изменены в модели для [{'id': 100016, 'name': 'Стена: 200,00 мм'}, {'id': 100017, 'name': 'Стена: 200,00 мм'}] (требуется перегенерация отчёта)
+2026-12-12T17:39:10+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (f7df127abeaf9d1ebcf8fad8dcc49c4b963c87049a2f8dce618593747a51b9a5)
+2026-12-12T17:39:10+0300 | ERROR    | ОТКАЗ ВО ВНЕСЕНИИ ИЗМЕНЕНИЙ: у объекта ID=100023 в модели Renga свойство Security_Level не равно 'Top_Secret'.
+2026-12-12T17:39:10+0300 | CRITICAL | [SECURITY ALERT] Отчет был скомпрометирован! (Повреждение структуры/кодировки JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1))
+2026-12-12T17:40:32+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T17:40:32+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T17:40:33+0300 | INFO     | [VALIDATOR] Валидация отчёта и модели .rnp УСПЕШНА (Top_Secret=4, активных уязвимостей в модели=0).
+2026-12-12T17:47:30+0300 | INFO     | [ROLLBACK] Закрытие открытого проекта в Renga перед восстановлением...
+2026-12-12T17:47:30+0300 | INFO     | [ROLLBACK] Модель успешно откачена к версии v001 (baseline-original) -> E:\modelrenga\security_audit_model.rnp
+2026-12-12T17:47:31+0300 | INFO     | [ROLLBACK] Восстановленная модель повторно открыта в Renga.
+2026-12-12T17:47:31+0300 | INFO     | Открытие модели Renga: E:\modelrenga\security_audit_model.rnp
+2026-12-12T17:47:31+0300 | INFO     | Подключено к Renga COM API (версия 9.4.0.34553)
+2026-12-12T17:47:31+0300 | INFO     | Аудит открытого проекта: E:\modelrenga\security_audit_model.rnp
+2026-12-12T17:47:31+0300 | INFO     | Найдено определений свойства 'Security_Level' в IPropertyManager: 2 ({A288D248-C715-4796-A911-83B2DCD4BDD9}, {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4})
+2026-12-12T17:47:31+0300 | INFO     | Найдено определений свойства 'Encryption_Status' в IPropertyManager: 2 ({B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B}, {B399E359-D826-5807-BA22-94C3EDE5CEEA})
+2026-12-12T17:47:31+0300 | INFO     | Всего объектов в модели IModel: 14
+2026-12-12T17:47:31+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100016 | Name="Стена: 200,00 мм" | Encryption_Status=None
+2026-12-12T17:47:31+0300 | WARNING  | [STAGE 2] УЯЗВИМОСТЬ | ID=100016 | Name="Стена: 200,00 мм" | issue="Missing Encryption" (текущее значение: None)
+2026-12-12T17:47:31+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100017 | Name="Стена: 200,00 мм" | Encryption_Status=None
+2026-12-12T17:47:31+0300 | WARNING  | [STAGE 2] УЯЗВИМОСТЬ | ID=100017 | Name="Стена: 200,00 мм" | issue="Missing Encryption" (текущее значение: None)
+2026-12-12T17:47:31+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100019 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T17:47:31+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100021 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T17:47:31+0300 | INFO     | Итоги аудита: всего объектов=14 | Top_Secret=4 | уязвимых=2
+2026-12-12T17:47:31+0300 | INFO     | Отчёт сохранён (UTF-8 без BOM): E:\modelrenga\report.json
+2026-12-12T17:47:31+0300 | INFO     | Контрольная сумма SHA-256 (E:\modelrenga\report.sha256): 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12T17:47:31+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T17:47:31+0300 | INFO     | [VALIDATOR] Валидация отчёта и модели .rnp УСПЕШНА (Top_Secret=4, активных уязвимостей в модели=2).
+2026-12-12T17:47:31+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T17:47:31+0300 | CRITICAL | [SECURITY ALERT] Отчет был скомпрометирован! (Несовпадение SHA-256: ожидалось 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7, вычислено a7aadd2cb4ae08f9d0538baf210243c1d6fcb6df57b447f93ced65aa3dc67580)
+2026-12-12T17:47:31+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T17:47:31+0300 | INFO     | [BACKUP] Создана резервная копия v003 (pre-remediation): security_audit_model.v003.20261212T144731Z.pre-remediation.rnp | SHA-256=f6699bf029dc52982649f67c0d0dd0e3ef1dfde2417e89a3a045febcdf10f2c6
+2026-12-12T17:47:31+0300 | INFO     | Транзакция IOperation.Start() открыта для обновления 2 объектов.
+2026-12-12T17:47:31+0300 | INFO     | Транзакция IOperation.Apply() успешно зафиксирована.
+2026-12-12T17:47:31+0300 | INFO     | [AUDIT] REMEDIATED | ID=100016 | Name="Стена: 200,00 мм" | Encryption_Status: было="None" -> стало="AES-256"
+2026-12-12T17:47:31+0300 | INFO     | [AUDIT] REMEDIATED | ID=100017 | Name="Стена: 200,00 мм" | Encryption_Status: было="None" -> стало="AES-256"
+2026-12-12T17:47:31+0300 | INFO     | Изменения сохранены на диск в файл модели: E:\modelrenga\security_audit_model.rnp
+2026-12-12T17:47:31+0300 | INFO     | Итог безопасного устранения: обновлено=2 | пропущено (идемпотентно)=0 | всего по отчёту=2
+2026-12-12T17:47:31+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T17:47:32+0300 | INFO     | [AUDIT] IDEMPOTENT SKIP | ID=100016 | Name="Стена: 200,00 мм" | Encryption_Status: было="AES-256" -> стало="AES-256" (изменение не требуется)
+2026-12-12T17:47:32+0300 | INFO     | [AUDIT] IDEMPOTENT SKIP | ID=100017 | Name="Стена: 200,00 мм" | Encryption_Status: было="AES-256" -> стало="AES-256" (изменение не требуется)
+2026-12-12T17:47:32+0300 | INFO     | Идемпотентный запуск завершён: все 2 объектов из отчёта уже имеют Encryption_Status="AES-256". Транзакция не требуется.
+2026-12-12T17:47:32+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T17:47:32+0300 | INFO     | [VALIDATOR] Валидация отчёта и модели .rnp УСПЕШНА (Top_Secret=4, активных уязвимостей в модели=0).
+2026-12-12T17:47:32+0300 | INFO     | Подключено к Renga COM API (версия 9.4.0.34553)
+2026-12-12T17:47:32+0300 | INFO     | Аудит открытого проекта: E:\modelrenga\security_audit_model.rnp
+2026-12-12T17:47:32+0300 | INFO     | Найдено определений свойства 'Security_Level' в IPropertyManager: 2 ({A288D248-C715-4796-A911-83B2DCD4BDD9}, {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4})
+2026-12-12T17:47:32+0300 | INFO     | Найдено определений свойства 'Encryption_Status' в IPropertyManager: 2 ({B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B}, {B399E359-D826-5807-BA22-94C3EDE5CEEA})
+2026-12-12T17:47:32+0300 | INFO     | Всего объектов в модели IModel: 14
+2026-12-12T17:47:32+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100016 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T17:47:32+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100017 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T17:47:32+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100019 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T17:47:32+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100021 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T17:47:32+0300 | INFO     | Итоги аудита: всего объектов=14 | Top_Secret=4 | уязвимых=0
+2026-12-12T17:47:32+0300 | INFO     | Отчёт сохранён (UTF-8 без BOM): C:\Users\ilya\AppData\Local\Temp\tmp275l73hs\report_after.json
+2026-12-12T17:47:32+0300 | INFO     | Контрольная сумма SHA-256 (C:\Users\ilya\AppData\Local\Temp\tmp275l73hs\report_after.sha256): 7a1d90ab80d35eb28ad183d0fbda2516cc271431350cd05acab5624112ea3daa
+2026-12-12T17:47:32+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T17:47:32+0300 | WARNING  | [VALIDATOR] Обнаружено несоответствие: Рассинхронизация отчёта с моделью: свойства Encryption_Status уже изменены в модели для [{'id': 100016, 'name': 'Стена: 200,00 мм'}, {'id': 100017, 'name': 'Стена: 200,00 мм'}] (требуется перегенерация отчёта)
+2026-12-12T17:47:32+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (f7df127abeaf9d1ebcf8fad8dcc49c4b963c87049a2f8dce618593747a51b9a5)
+2026-12-12T17:47:32+0300 | ERROR    | ОТКАЗ ВО ВНЕСЕНИИ ИЗМЕНЕНИЙ: у объекта ID=100023 в модели Renga свойство Security_Level не равно 'Top_Secret'.
+2026-12-12T17:47:32+0300 | CRITICAL | [SECURITY ALERT] Отчет был скомпрометирован! (Повреждение структуры/кодировки JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1))
+2026-12-12T17:51:42+0300 | INFO     | [ROLLBACK] Модель успешно откачена к версии v001 (baseline-original) -> E:\modelrenga\backups\security_audit_model.original.rnp
+2026-12-12T17:51:53+0300 | INFO     | [ROLLBACK] Закрытие открытого проекта в Renga перед восстановлением...
+2026-12-12T17:51:54+0300 | INFO     | [ROLLBACK] Модель успешно откачена к версии v001 (baseline-original) -> E:\modelrenga\security_audit_model.rnp
+2026-12-12T19:48:11+0300 | INFO     | [BACKUP] Создана резервная копия v001 (baseline-original): security_audit_model.v001.20261212T164811Z.baseline-original.rnp | SHA-256=f6699bf029dc52982649f67c0d0dd0e3ef1dfde2417e89a3a045febcdf10f2c6
+2026-12-12T19:48:11+0300 | INFO     | Открытие модели Renga: C:\RengaJuryDemo\security_audit_model.rnp
+2026-12-12T19:48:11+0300 | INFO     | Подключено к Renga COM API (версия 9.4.0.34553)
+2026-12-12T19:48:11+0300 | INFO     | Аудит открытого проекта: C:\RengaJuryDemo\security_audit_model.rnp
+2026-12-12T19:48:11+0300 | INFO     | Найдено определений свойства 'Security_Level' в IPropertyManager: 2 ({A288D248-C715-4796-A911-83B2DCD4BDD9}, {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4})
+2026-12-12T19:48:11+0300 | INFO     | Найдено определений свойства 'Encryption_Status' в IPropertyManager: 2 ({B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B}, {B399E359-D826-5807-BA22-94C3EDE5CEEA})
+2026-12-12T19:48:11+0300 | INFO     | Всего объектов в модели IModel: 14
+2026-12-12T19:48:11+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100016 | Name="Стена: 200,00 мм" | Encryption_Status=None
+2026-12-12T19:48:11+0300 | WARNING  | [STAGE 2] УЯЗВИМОСТЬ | ID=100016 | Name="Стена: 200,00 мм" | issue="Missing Encryption" (текущее значение: None)
+2026-12-12T19:48:11+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100017 | Name="Стена: 200,00 мм" | Encryption_Status=None
+2026-12-12T19:48:11+0300 | WARNING  | [STAGE 2] УЯЗВИМОСТЬ | ID=100017 | Name="Стена: 200,00 мм" | issue="Missing Encryption" (текущее значение: None)
+2026-12-12T19:48:11+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100019 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T19:48:11+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100021 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T19:48:11+0300 | INFO     | Итоги аудита: всего объектов=14 | Top_Secret=4 | уязвимых=2
+2026-12-12T19:48:11+0300 | INFO     | Отчёт сохранён (UTF-8 без BOM): C:\RengaJuryDemo\report.json
+2026-12-12T19:48:11+0300 | INFO     | Контрольная сумма SHA-256 (C:\RengaJuryDemo\report.sha256): 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7
+2026-12-12T19:48:11+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T19:48:11+0300 | INFO     | [VALIDATOR] Валидация отчёта и модели .rnp УСПЕШНА (Top_Secret=4, активных уязвимостей в модели=2).
+2026-12-12T19:48:11+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T19:48:11+0300 | CRITICAL | [SECURITY ALERT] Отчет был скомпрометирован! (Несовпадение SHA-256: ожидалось 9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7, вычислено a7aadd2cb4ae08f9d0538baf210243c1d6fcb6df57b447f93ced65aa3dc67580)
+2026-12-12T19:48:11+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T19:48:11+0300 | INFO     | [BACKUP] Создана резервная копия v002 (pre-remediation): security_audit_model.v002.20261212T164811Z.pre-remediation.rnp | SHA-256=f6699bf029dc52982649f67c0d0dd0e3ef1dfde2417e89a3a045febcdf10f2c6
+2026-12-12T19:48:11+0300 | INFO     | Транзакция IOperation.Start() открыта для обновления 2 объектов.
+2026-12-12T19:48:11+0300 | INFO     | Транзакция IOperation.Apply() успешно зафиксирована.
+2026-12-12T19:48:11+0300 | INFO     | [AUDIT] REMEDIATED | ID=100016 | Name="Стена: 200,00 мм" | Encryption_Status: было="None" -> стало="AES-256"
+2026-12-12T19:48:11+0300 | INFO     | [AUDIT] REMEDIATED | ID=100017 | Name="Стена: 200,00 мм" | Encryption_Status: было="None" -> стало="AES-256"
+2026-12-12T19:48:11+0300 | INFO     | Изменения сохранены на диск в файл модели: C:\RengaJuryDemo\security_audit_model.rnp
+2026-12-12T19:48:11+0300 | INFO     | Итог безопасного устранения: обновлено=2 | пропущено (идемпотентно)=0 | всего по отчёту=2
+2026-12-12T19:48:11+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T19:48:11+0300 | INFO     | [AUDIT] IDEMPOTENT SKIP | ID=100016 | Name="Стена: 200,00 мм" | Encryption_Status: было="AES-256" -> стало="AES-256" (изменение не требуется)
+2026-12-12T19:48:11+0300 | INFO     | [AUDIT] IDEMPOTENT SKIP | ID=100017 | Name="Стена: 200,00 мм" | Encryption_Status: было="AES-256" -> стало="AES-256" (изменение не требуется)
+2026-12-12T19:48:11+0300 | INFO     | Идемпотентный запуск завершён: все 2 объектов из отчёта уже имеют Encryption_Status="AES-256". Транзакция не требуется.
+2026-12-12T19:48:11+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T19:48:12+0300 | INFO     | [VALIDATOR] Валидация отчёта и модели .rnp УСПЕШНА (Top_Secret=4, активных уязвимостей в модели=0).
+2026-12-12T19:48:12+0300 | INFO     | Подключено к Renga COM API (версия 9.4.0.34553)
+2026-12-12T19:48:12+0300 | INFO     | Аудит открытого проекта: C:\RengaJuryDemo\security_audit_model.rnp
+2026-12-12T19:48:12+0300 | INFO     | Найдено определений свойства 'Security_Level' в IPropertyManager: 2 ({A288D248-C715-4796-A911-83B2DCD4BDD9}, {6F1D2C3A-8B4E-4A57-9C21-3E5D7A90B1F4})
+2026-12-12T19:48:12+0300 | INFO     | Найдено определений свойства 'Encryption_Status' в IPropertyManager: 2 ({B7A94E52-0D3C-4F68-A1E9-52C8D4F6730B}, {B399E359-D826-5807-BA22-94C3EDE5CEEA})
+2026-12-12T19:48:12+0300 | INFO     | Всего объектов в модели IModel: 14
+2026-12-12T19:48:12+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100016 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T19:48:12+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100017 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T19:48:12+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100019 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T19:48:12+0300 | INFO     | [STAGE 1] Найден актив Top_Secret | ID=100021 | Name="Стена: 200,00 мм" | Encryption_Status=AES-256
+2026-12-12T19:48:12+0300 | INFO     | Итоги аудита: всего объектов=14 | Top_Secret=4 | уязвимых=0
+2026-12-12T19:48:12+0300 | INFO     | Отчёт сохранён (UTF-8 без BOM): C:\Users\19vad\AppData\Local\Temp\tmpl072dwpr\report_after.json
+2026-12-12T19:48:12+0300 | INFO     | Контрольная сумма SHA-256 (C:\Users\19vad\AppData\Local\Temp\tmpl072dwpr\report_after.sha256): 7a1d90ab80d35eb28ad183d0fbda2516cc271431350cd05acab5624112ea3daa
+2026-12-12T19:48:12+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (9758811230e89acafb6dcbe085f235a6dbcf977fc3468334218fbc0b6890e1b7)
+2026-12-12T19:48:12+0300 | WARNING  | [VALIDATOR] Обнаружено несоответствие: Рассинхронизация отчёта с моделью: свойства Encryption_Status уже изменены в модели для [{'id': 100016, 'name': 'Стена: 200,00 мм'}, {'id': 100017, 'name': 'Стена: 200,00 мм'}] (требуется перегенерация отчёта)
+2026-12-12T19:48:12+0300 | INFO     | Проверка целостности УСПЕШНА: SHA-256 совпадает (f7df127abeaf9d1ebcf8fad8dcc49c4b963c87049a2f8dce618593747a51b9a5)
+2026-12-12T19:48:12+0300 | ERROR    | ОТКАЗ ВО ВНЕСЕНИИ ИЗМЕНЕНИЙ: у объекта ID=100023 в модели Renga свойство Security_Level не равно 'Top_Secret'.
+2026-12-12T19:48:12+0300 | CRITICAL | [SECURITY ALERT] Отчет был скомпрометирован! (Повреждение структуры/кодировки JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1))
